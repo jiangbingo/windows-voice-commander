@@ -1,0 +1,7 @@
+{
+  "name": "Windows MCP Voice Commander",
+  "description": "A futuristic voice command interface for controlling Windows via Gemini and MCP protocol. Designed for showroom demonstrations.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
